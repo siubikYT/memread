@@ -132,6 +132,6 @@ static void MemoryReader_cleanup(void) {
 module_init(MemoryReader_init);
 module_exit(MemoryReader_cleanup);
 
-MODULE_LICENSE("GPL-3.0");
+MODULE_LICENSE("GPL");
 MODULE_AUTHOR("Octangle");
 MODULE_DESCRIPTION("memread, a kernel-level memory read driver for interfacing with userspace for various tasks.");
